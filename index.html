@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <title>Evolve Idle</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <h1>Evolve Idle</h1>
+        <p>初心者プログラマが思い付きで作った放置ゲーム</p>
+        <h1>ステータス</h1>
+        <p>名前: <input type="text" id="name"> | 信頼度 : <span id="shinrai">1</span></p>
+        <h1>リソース</h1>
+        <h2>コイン</h2>
+        <p>お金。ほぼすべてのリソースに必要です。</p>
+        <input type="button" id="coinButton" value="+1 コイン">
+        <input type="button" id="upgradeCoinButton" value="アップグレード (10 コイン)">
+        <p>現在のコイン: <span id="coinCount">0</span> | <span id="coinPerSec">0</span> コイン/秒</p>
+        <h2>木</h2>
+        <p>木を集めると一部の建物を建てられるようになります。</p>
+        <input type="button" id="woodButton" value="+1 木">
+        <input type="button" id="upgradeWoodButton" value="アップグレード (30 コイン + 10 木)">
+        <p>現在の木: <span id="woodCount">0</span> | <span id="woodPerSec">0</span> 木/秒</p>
+        <h2>石</h2>
+        <p>石を集めると一部の道具の材料になります。</p>
+        <input type="button" id="stoneButton" value="+1 石">
+        <input type="button" id="upgradeStoneButton" value="アップグレード">
+        <h1>行動</h1>
+        <h2>労働</h2>
+        <p>働き、コインを獲得します。木や石を集めると、信頼度が上がり、仕事に就けるようになります。</p>
+        <input type="button" id="workButton" value="働く (1 コイン)">
+        <p>仕事レベル: <span id="workLevel">0</span> | 秒給: <span id="byokyu">0</span> コイン</p>
+        <h1>建物</h1>
+        <h1>道具</h1>
+    </body>
+</html>
